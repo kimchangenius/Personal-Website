@@ -1,34 +1,148 @@
 %PDF-1.4
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Length 193 >>
-stream
-BT /F1 22 Tf 72 708 Td (Curriculum Vitae) Tj ET
-BT /F1 12 Tf 72 676 Td (This is a placeholder file.) Tj ET
-BT /F1 12 Tf 72 658 Td (Replace cv.pdf in the repository root with your own CV.) Tj ET
-endstream
+<< /Type /Pages /Kids [9 0 R 11 0 R] /Count 2 >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Length 4306 >>
+stream
+BT 0 0 0 rg /F2 21 Tf 56 759.89 Td (Kim Chanjin) Tj ET
+BT 0.4 0.4 0.4 rg /F1 10 Tf 56 739.39 Td (Undergraduate Researcher) Tj ET
+BT 0.4 0.4 0.4 rg /F1 10 Tf 56 724.89 Td (School of Computer and Information Engineering) Tj ET
+BT 0.4 0.4 0.4 rg /F1 10 Tf 56 710.39 Td (Kwangwoon University) Tj ET
+BT 0.4 0.4 0.4 rg /F1 10 Tf 56 695.89 Td (Human-Data Interaction Lab) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 56 675.89 Td (khlk0713@kw.ac.kr) Tj ET
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 138.5 675.89 Td (  ·  ) Tj ET
+BT 0.1 0.34 0.63 rg /F1 9.5 Tf 151.7 675.89 Td (GitHub) Tj ET
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 181.27 675.89 Td (  ·  ) Tj ET
+BT 0.1 0.34 0.63 rg /F1 9.5 Tf 194.47 675.89 Td (ORCID) Tj ET
+BT 0.4 0.4 0.4 rg /F3 10 Tf 56 653.89 Td (I am a researcher interested in data visualization, visual analytics, transportation systems, and) Tj ET
+BT 0.4 0.4 0.4 rg /F3 10 Tf 56 639.89 Td (human-centered data analysis.) Tj ET
+BT 0 0 0 rg /F2 12.5 Tf 56 611.89 Td (Research Interests) Tj ET
+0.85 G 0.9 w 56 604.89 m 539.28 604.89 l S
+BT 0 0 0 rg /F1 10 Tf 56 587.39 Td (Visual Analytics · Data Visualization · Transportation Visualization · Human-Computer Interaction) Tj ET
+BT 0 0 0 rg /F2 12.5 Tf 56 559.39 Td (Education) Tj ET
+0.85 G 0.9 w 56 552.39 m 539.28 552.39 l S
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 56 531.39 Td (2024 – Present) Tj ET
+BT 0 0 0 rg /F2 10 Tf 174 531.39 Td (M.S. in XXXXX) Tj ET
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 174 518.39 Td (XXXX University) Tj ET
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 56 497.39 Td (2020 – 2024) Tj ET
+BT 0 0 0 rg /F2 10 Tf 174 497.39 Td (B.S. in XXXXX) Tj ET
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 174 484.39 Td (XXXX University) Tj ET
+BT 0 0 0 rg /F2 12.5 Tf 56 449.39 Td (Experience) Tj ET
+0.85 G 0.9 w 56 442.39 m 539.28 442.39 l S
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 56 421.39 Td (2025 – Present) Tj ET
+BT 0 0 0 rg /F2 10 Tf 174 421.39 Td (Research Assistant) Tj ET
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 174 408.39 Td (XXXX Laboratory, XXXX University) Tj ET
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 56 387.39 Td (2024) Tj ET
+BT 0 0 0 rg /F2 10 Tf 174 387.39 Td (Research Intern) Tj ET
+BT 0.4 0.4 0.4 rg /F1 9.5 Tf 174 374.39 Td (XXXX Institute) Tj ET
+BT 0 0 0 rg /F2 12.5 Tf 56 339.39 Td (Publications) Tj ET
+0.85 G 0.9 w 56 332.39 m 539.28 332.39 l S
+BT 0 0 0 rg /F2 11 Tf 56 309.39 Td (2026) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 293.89 Td (Paper Title 1) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 56 280.89 Td (Your) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 80.28 280.89 Td (Name) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 106.15 280.89 Td (,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 111.43 280.89 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 153.15 280.89 Td (A,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 164.77 280.89 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 206.48 280.89 Td (B) Tj ET
+BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 267.89 Td (IEEE VIS, 2026 · Conference Paper) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 245.39 Td (Paper Title 2) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 56 232.39 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 97.71 232.39 Td (A,) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 109.33 232.39 Td (Your) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 133.62 232.39 Td (Name) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 159.48 232.39 Td (,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 164.77 232.39 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 206.48 232.39 Td (B) Tj ET
+BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 219.39 Td (IEEE Transactions on Visualization and Computer Graphics \(TVCG\), 2026 · Journal Article) Tj ET
+BT 0 0 0 rg /F2 11 Tf 56 190.39 Td (2025) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 174.89 Td (Paper Title 3) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 56 161.89 Td (Your) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 80.28 161.89 Td (Name) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 106.15 161.89 Td (*,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 115.13 161.89 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 156.84 161.89 Td (C*) Tj ET
+BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 148.89 Td (ACM CHI, 2025 · Conference Paper) Tj ET
+BT 0.4 0.4 0.4 rg /F1 8.5 Tf 56 136.89 Td (* Equal contribution) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 114.39 Td (Paper Title 4) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 56 101.39 Td (Your) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 80.28 101.39 Td (Name) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 106.15 101.39 Td (,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 111.43 101.39 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 153.15 101.39 Td (D) Tj ET
+BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 88.39 Td (arXiv preprint, 2025 · Preprint) Tj ET
+BT 0.4 0.4 0.4 rg /F1 8.5 Tf 289.37 30 Td (1 / 2) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [56 672.89 138.5 685.39] /Border [0 0 0] /A << /S /URI /URI (mailto:khlk0713@kw.ac.kr) >> >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [151.7 672.89 181.27 685.39] /Border [0 0 0] /A << /S /URI /URI (https://github.com/kimchangenius) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [194.47 672.89 225.08 685.39] /Border [0 0 0] /A << /S /URI /URI (https://orcid.org/0009-0007-6818-4853) >> >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R /Annots [6 0 R 7 0 R 8 0 R] >>
+endobj
+10 0 obj
+<< /Length 1067 >>
+stream
+BT 0 0 0 rg /F2 11 Tf 56 765.89 Td (2024) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 750.39 Td (Paper Title 5) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 56 737.39 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 97.71 737.39 Td (B,) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 109.33 737.39 Td (Your) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 133.62 737.39 Td (Name) Tj ET
+BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 724.39 Td (IEEE VIS Workshop on XXXXX, 2024 · Workshop) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 701.89 Td (Paper Title 6) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 56 688.89 Td (Your) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 80.28 688.89 Td (Name) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 106.15 688.89 Td (,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 111.43 688.89 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 153.15 688.89 Td (E,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 164.77 688.89 Td (Coauthor) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 206.48 688.89 Td (F) Tj ET
+BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 675.89 Td (International Journal of XXXXX, 2024 · Journal Article) Tj ET
+BT 0.4 0.4 0.4 rg /F1 8.5 Tf 56 642.89 Td (Last updated: August 2026) Tj ET
+BT 0.4 0.4 0.4 rg /F1 8.5 Tf 289.37 30 Td (2 / 2) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 4 0 R >>
 endobj
 xref
-0 6
+0 13
 0000000000 65535 f 
 0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000241 00000 n 
-0000000485 00000 n 
+0000000106 00000 n 
+0000000208 00000 n 
+0000000313 00000 n 
+0000000377 00000 n 
+0000004735 00000 n 
+0000004880 00000 n 
+0000005037 00000 n 
+0000005200 00000 n 
+0000005380 00000 n 
+0000006500 00000 n 
+0000006654 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 13 /Root 12 0 R >>
 startxref
-555
+6704
 %%EOF

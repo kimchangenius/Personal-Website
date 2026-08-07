@@ -10,6 +10,7 @@ npm 설치나 빌드 과정 없이 **GitHub Pages에 업로드하면 바로 작�
 ├── index.html          ← 메인(Home) 페이지
 ├── publications.html   ← 전체 논문 목록 페이지
 ├── cv.pdf              ← CV 파일 (본인 CV로 교체하세요)
+├── make-cv.js          ← (선택) 홈페이지 내용으로 cv.pdf를 만드는 스크립트
 ├── css/
 │   └── style.css       ← 전체 스타일 (색상 변경 등)
 ├── assets/
@@ -17,7 +18,8 @@ npm 설치나 빌드 과정 없이 **GitHub Pages에 업로드하면 바로 작�
 └── README.md
 ```
 
-JavaScript는 사용하지 않습니다. 위 파일이 전부입니다.
+웹사이트 자체는 JavaScript 없이 HTML과 CSS만으로 동작합니다.
+`make-cv.js`는 브라우저가 아니라 내 컴퓨터에서 실행하는 선택용 도구로, 배포와는 무관합니다.
 
 ## 로컬에서 미리보기
 
@@ -66,7 +68,7 @@ HTML 파일을 메모장이나 VS Code로 열고 **`EDIT`로 검색**하면 수�
 | 경력 (Experience) | `index.html` | 아래 "학력/경력 추가하기" 참고 |
 | 논문 추가 | `publications.html` | 아래 "논문 추가하기" 참고 |
 | 대표 논문 변경 | `index.html` | Selected Publications 섹션의 논문 블록을 교체 (3~5개 권장) |
-| CV | `cv.pdf` | 같은 이름으로 본인 CV 파일을 덮어쓰기 |
+| CV | `cv.pdf` | 본인 CV 파일로 덮어쓰기, 또는 `node make-cv.js`로 자동 생성 (아래 "CV 자동 생성하기" 참고) |
 | 포인트 색상 | `css/style.css` | 파일 맨 위 `--accent` 값 변경 |
 | footer 연도 / 날짜 | 두 HTML 파일 | 맨 아래 `© 2026 ...` 부분 수정 |
 
@@ -121,3 +123,25 @@ HTML 파일을 메모장이나 VS Code로 열고 **`EDIT`로 검색**하면 수�
 
 메인 페이지의 Selected Publications도 같은 구조를 사용하므로,
 `publications.html`에서 완성한 블록을 `index.html`에 그대로 복사해 쓰면 됩니다.
+
+## CV 자동 생성하기 (선택)
+
+직접 만든 CV를 `cv.pdf` 이름으로 올려도 되고, 홈페이지에 입력해 둔 내용
+(프로필, Research Interests, Education, Experience, 논문 목록)으로 CV를 자동 생성할 수도 있습니다.
+
+1. [nodejs.org](https://nodejs.org)에서 Node.js를 설치합니다. (이미 설치되어 있으면 생략)
+2. `index.html`과 `publications.html`의 내용을 먼저 수정합니다.
+3. 이 폴더에서 터미널(PowerShell 또는 명령 프롬프트)을 열고 다음을 실행합니다.
+
+       node make-cv.js
+
+4. 같은 폴더에 `cv.pdf`가 새로 만들어집니다. 열어서 확인한 뒤 GitHub에 업로드하세요.
+
+참고 사항:
+
+- 스크립트는 홈페이지 HTML을 **읽기만 하며 수정하지 않습니다.** 외부 패키지 설치도 필요 없습니다.
+- 홈페이지 내용을 바꿀 때마다 다시 실행하면 CV가 최신 상태로 갱신됩니다.
+- 이메일과 Google Scholar 등 외부 링크는 PDF 안에서 클릭 가능한 링크로 들어갑니다.
+- PDF 기본 폰트(Helvetica) 한계로 **한글 등 라틴 문자 이외의 글자는 `?`로 표시**됩니다.
+  한글 CV가 필요하면 직접 만든 PDF를 `cv.pdf`로 올려 주세요.
+- `make-cv.js`는 배포에 필요 없으므로 GitHub에 올리지 않아도 됩니다. (올려도 문제는 없습니다)
