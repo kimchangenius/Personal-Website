@@ -1,0 +1,14 @@
+# Node (이 사이트에는 필요 없음 — 실수로 커밋되는 것 방지)
+node_modules/
+
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# claude
+.claude/*
+
+Requirement.md
+
