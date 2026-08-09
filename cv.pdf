@@ -9,10 +9,10 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Type /Pages /Kids [9 0 R 11 0 R] /Count 2 >>
+<< /Type /Pages /Kids [9 0 R] /Count 1 >>
 endobj
 5 0 obj
-<< /Length 4306 >>
+<< /Length 3552 >>
 stream
 BT 0 0 0 rg /F2 21 Tf 56 759.89 Td (Kim Chanjin) Tj ET
 BT 0.4 0.4 0.4 rg /F1 10 Tf 56 739.39 Td (Undergraduate Researcher) Tj ET
@@ -48,41 +48,24 @@ BT 0.4 0.4 0.4 rg /F1 9.5 Tf 174 374.39 Td (XXXX Institute) Tj ET
 BT 0 0 0 rg /F2 12.5 Tf 56 339.39 Td (Publications) Tj ET
 0.85 G 0.9 w 56 332.39 m 539.28 332.39 l S
 BT 0 0 0 rg /F2 11 Tf 56 309.39 Td (2026) Tj ET
-BT 0 0 0 rg /F2 10 Tf 56 293.89 Td (Paper Title 1) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 56 280.89 Td (Your) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 80.28 280.89 Td (Name) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 106.15 280.89 Td (,) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 111.43 280.89 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 153.15 280.89 Td (A,) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 164.77 280.89 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 206.48 280.89 Td (B) Tj ET
-BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 267.89 Td (IEEE VIS, 2026 · Conference Paper) Tj ET
-BT 0 0 0 rg /F2 10 Tf 56 245.39 Td (Paper Title 2) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 56 232.39 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 97.71 232.39 Td (A,) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 109.33 232.39 Td (Your) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 133.62 232.39 Td (Name) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 159.48 232.39 Td (,) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 164.77 232.39 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 206.48 232.39 Td (B) Tj ET
-BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 219.39 Td (IEEE Transactions on Visualization and Computer Graphics \(TVCG\), 2026 · Journal Article) Tj ET
-BT 0 0 0 rg /F2 11 Tf 56 190.39 Td (2025) Tj ET
-BT 0 0 0 rg /F2 10 Tf 56 174.89 Td (Paper Title 3) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 56 161.89 Td (Your) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 80.28 161.89 Td (Name) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 106.15 161.89 Td (*,) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 115.13 161.89 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 156.84 161.89 Td (C*) Tj ET
-BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 148.89 Td (ACM CHI, 2025 · Conference Paper) Tj ET
-BT 0.4 0.4 0.4 rg /F1 8.5 Tf 56 136.89 Td (* Equal contribution) Tj ET
-BT 0 0 0 rg /F2 10 Tf 56 114.39 Td (Paper Title 4) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 56 101.39 Td (Your) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 80.28 101.39 Td (Name) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 106.15 101.39 Td (,) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 111.43 101.39 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 153.15 101.39 Td (D) Tj ET
-BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 88.39 Td (arXiv preprint, 2025 · Preprint) Tj ET
-BT 0.4 0.4 0.4 rg /F1 8.5 Tf 289.37 30 Td (1 / 2) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 293.89 Td (DRT ?? ?? ?? ??? ?? ??? ???? ?? ? ?? \(Design and Implementation of a Visualization Dashboard for) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 280.39 Td (DRT Vehicle Operation Pattern Analysis\)) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 56 267.39 Td (ChanJin) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 96.12 267.39 Td (Kim) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 114.06 267.39 Td (,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 119.35 267.39 Td (DongHwa) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 163.69 267.39 Td (Shin) Tj ET
+BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 254.39 Td (KCC 2026 \(??????? ???????????\) · Conference Paper) Tj ET
+BT 0 0 0 rg /F2 11 Tf 56 225.39 Td (2025) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 209.89 Td (?? ??? ???? ??? ?? ?? ?? ? ??? ??? \(Safety Path Recommendation and Visualization System Using) Tj ET
+BT 0 0 0 rg /F2 10 Tf 56 196.39 Td (Safety Infrastructure Data\)) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 56 183.39 Td (ChanJin) Tj ET
+BT 0 0 0 rg /F2 9.5 Tf 96.12 183.39 Td (Kim) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 114.06 183.39 Td (,) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 119.35 183.39 Td (DongHwa) Tj ET
+BT 0 0 0 rg /F1 9.5 Tf 163.69 183.39 Td (Shin) Tj ET
+BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 170.39 Td (KCC 2025 \(??????? ???????????\) · Conference Paper) Tj ET
+BT 0.4 0.4 0.4 rg /F1 8.5 Tf 56 137.39 Td (Last updated: August 2026) Tj ET
 endstream
 endobj
 6 0 obj
@@ -98,51 +81,23 @@ endobj
 << /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 5 0 R /Annots [6 0 R 7 0 R 8 0 R] >>
 endobj
 10 0 obj
-<< /Length 1067 >>
-stream
-BT 0 0 0 rg /F2 11 Tf 56 765.89 Td (2024) Tj ET
-BT 0 0 0 rg /F2 10 Tf 56 750.39 Td (Paper Title 5) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 56 737.39 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 97.71 737.39 Td (B,) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 109.33 737.39 Td (Your) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 133.62 737.39 Td (Name) Tj ET
-BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 724.39 Td (IEEE VIS Workshop on XXXXX, 2024 · Workshop) Tj ET
-BT 0 0 0 rg /F2 10 Tf 56 701.89 Td (Paper Title 6) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 56 688.89 Td (Your) Tj ET
-BT 0 0 0 rg /F2 9.5 Tf 80.28 688.89 Td (Name) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 106.15 688.89 Td (,) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 111.43 688.89 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 153.15 688.89 Td (E,) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 164.77 688.89 Td (Coauthor) Tj ET
-BT 0 0 0 rg /F1 9.5 Tf 206.48 688.89 Td (F) Tj ET
-BT 0.4 0.4 0.4 rg /F3 9.5 Tf 56 675.89 Td (International Journal of XXXXX, 2024 · Journal Article) Tj ET
-BT 0.4 0.4 0.4 rg /F1 8.5 Tf 56 642.89 Td (Last updated: August 2026) Tj ET
-BT 0.4 0.4 0.4 rg /F1 8.5 Tf 289.37 30 Td (2 / 2) Tj ET
-endstream
-endobj
-11 0 obj
-<< /Type /Page /Parent 4 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R >> >> /Contents 10 0 R >>
-endobj
-12 0 obj
 << /Type /Catalog /Pages 4 0 R >>
 endobj
 xref
-0 13
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000106 00000 n 
 0000000208 00000 n 
 0000000313 00000 n 
-0000000377 00000 n 
-0000004735 00000 n 
-0000004880 00000 n 
-0000005037 00000 n 
-0000005200 00000 n 
-0000005380 00000 n 
-0000006500 00000 n 
-0000006654 00000 n 
+0000000370 00000 n 
+0000003974 00000 n 
+0000004119 00000 n 
+0000004276 00000 n 
+0000004439 00000 n 
+0000004619 00000 n 
 trailer
-<< /Size 13 /Root 12 0 R >>
+<< /Size 11 /Root 10 0 R >>
 startxref
-6704
+4669
 %%EOF
