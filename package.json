@@ -2,5 +2,8 @@
   "dependencies": {
     "claude": "^0.1.1",
     "code": "^5.2.4"
+  },
+  "devDependencies": {
+    "pdfkit": "^0.19.1"
   }
 }
