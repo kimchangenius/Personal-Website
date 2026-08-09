@@ -317,11 +317,11 @@ main.container {
 .publication {
   display: flex;
   gap: 1.1rem;
-  align-items: flex-start;
+  align-items: center;
 }
 
 .pub-thumb {
-  flex: 0 0 110px;
+  flex: 0 0 150px;
   display: block;
 }
 
@@ -345,12 +345,12 @@ main.container {
 }
 
 .pub-compact .pub-thumb {
-  flex-basis: 90px;
+  flex-basis: 125px;
 }
 
 @media (max-width: 480px) {
   .pub-thumb {
-    flex-basis: 80px;
+    flex-basis: 100px;
   }
 }
 
