@@ -313,6 +313,104 @@ main.container {
   text-underline-offset: 3px;
 }
 
+/* 논문 대표 이미지 (썸네일) */
+.publication {
+  display: flex;
+  gap: 1.1rem;
+  align-items: flex-start;
+}
+
+.pub-thumb {
+  flex: 0 0 110px;
+  display: block;
+}
+
+.pub-thumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.pub-thumb:hover img {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  transform: translateY(-1px);
+}
+
+.pub-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.pub-compact .pub-thumb {
+  flex-basis: 90px;
+}
+
+@media (max-width: 480px) {
+  .pub-thumb {
+    flex-basis: 80px;
+  }
+}
+
+/* 라이트박스 (이미지 클릭 시 원본 확대) */
+.lightbox-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.82);
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  cursor: zoom-out;
+}
+
+.lightbox-overlay.is-open {
+  display: flex;
+}
+
+.lightbox-image {
+  max-width: 95vw;
+  max-height: 92vh;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  cursor: default;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  border: 0;
+  background: none;
+  color: #fff;
+  font-size: 2.2rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+}
+
+.lightbox-close:hover {
+  opacity: 0.7;
+}
+
+/* 홈 화면 Selected Publications 축소 표시 */
+.pub-compact .pub-title {
+  font-size: 0.95rem;
+}
+
+.pub-compact .pub-authors,
+.pub-compact .pub-venue {
+  font-size: 0.85rem;
+}
+
+.pub-compact .pub-links {
+  font-size: 0.82rem;
+}
+
 /* "View all publications" 링크 */
 .view-all {
   margin: 1.25rem 0 0;
