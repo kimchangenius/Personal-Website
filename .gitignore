@@ -12,3 +12,7 @@ Thumbs.db
 
 Requirement.md
 make-cv.js
+# 개인정보가 포함된 프로젝트 보고서 (커밋 금지)
+data/AI_Tiki-taka/
+data/Chambit_Design/
+data/Industry-Academia_Collaboration_Project/

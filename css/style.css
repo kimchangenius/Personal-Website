@@ -22,6 +22,7 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  scrollbar-gutter: stable;   /* 스크롤바 유무에 따라 레이아웃이 좌우로 밀리지 않게 */
 }
 
 body {
@@ -351,6 +352,26 @@ main.container {
 @media (max-width: 480px) {
   .pub-thumb {
     flex-basis: 100px;
+  }
+}
+
+/* 프로젝트 포스터 썸네일 (오른쪽 열) */
+.cv-item-thumb {
+  grid-template-columns: 150px 1fr 110px;
+}
+
+.cv-item-thumb .pub-thumb {
+  align-self: start;
+}
+
+@media (max-width: 720px) {
+  .cv-item-thumb {
+    grid-template-columns: 1fr;
+  }
+
+  .cv-item-thumb .pub-thumb {
+    width: 125px;
+    margin-top: 0.35rem;
   }
 }
 
