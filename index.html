@@ -35,6 +35,7 @@
     <a class="site-name" href="index.html">Kim Chanjin</a>
     <ul class="nav-links">
       <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
       <li><a href="publications.html">Publications</a></li>
       <li><a href="cv.pdf" target="_blank" rel="noopener">CV</a></li>
     </ul>
@@ -182,111 +183,25 @@
   <section class="section">
     <h2>Projects</h2>
 
-    <div class="cv-item cv-item-thumb">
-      <div class="cv-period">2026.08 &ndash; 2026.11</div>
-      <div class="cv-detail">
-        <div class="cv-title">Physical AI 기반 포토리소그래피 장비 설계 및 불량 분석<br>
-          <span lang="en">(Physical AI-based Photolithography Equipment Design and Defect Analysis)</span></div>
-        <div class="cv-org" lang="en">AI Tiki-taka Project &middot; Team Aurelith &middot; Mentor</div>
-        <div class="cv-org" lang="en">Advised the team on OpenCV-based wafer alignment, U-Net pattern defect inspection, and integrating a local vision AI model with equipment control.</div>
-      </div>
-      <a class="pub-thumb" href="assets/projects/aurelith.png" data-lightbox>
-        <img src="assets/projects/aurelith.png"
-             alt="Physical AI 기반 포토리소그래피 장비 설계 및 불량 분석 프로젝트 포스터" loading="lazy">
-      </a>
-    </div>
+    <div data-source="projects.html" data-item=".cv-item" data-limit="2"></div>
 
-    <div class="cv-item cv-item-thumb">
-      <div class="cv-period">2026.05 &ndash; 2026.11</div>
-      <div class="cv-detail">
-        <div class="cv-title">스마트 모빌리티 의사결정 최적화를 위한 강화학습 기반 모델 구축 및 시각화 대시보드 설계<br>
-          <span lang="en">(Reinforcement Learning-based Model Development and Visualization Dashboard Design for Smart Mobility Decision Optimization)</span></div>
-        <div class="cv-org" lang="en">Industry-Academia Collaboration Project with MADI Co., Ltd. &middot; Team Leader (4 members)</div>
-        <div class="cv-org" lang="en">Led the project; designed and trained a Double DQN dispatch model for demand-responsive transit and designed its visualization dashboard. The team's learned policies cut average waiting time by up to 31% against the baseline, with a somewhat lower service rate.</div>
-      </div>
-      <a class="pub-thumb" href="assets/projects/drt-dispatch.png" data-lightbox>
-        <img src="assets/projects/drt-dispatch.png"
-             alt="스마트 모빌리티 의사결정 최적화를 위한 강화학습 기반 모델 구축 및 시각화 대시보드 설계 프로젝트 포스터" loading="lazy">
-      </a>
-    </div>
-
-    <div class="cv-item cv-item-thumb">
-      <div class="cv-period">2025.09 &ndash; 2025.12</div>
-      <div class="cv-detail">
-        <div class="cv-title">SUMO 기반 차량 단위 Multi-Agent Reinforcement Learning을 활용한 도시 교통 혼잡도 최적화 및 시각화 시스템 개발<br>
-          <span lang="en">(Urban Traffic Congestion Optimization and Visualization System Using SUMO-based Vehicle-level Multi-Agent Reinforcement Learning)</span></div>
-        <div class="cv-org" lang="en">Chambit Design Semester (student-led) &middot; Team Leader (3 members)</div>
-        <div class="cv-org" lang="en">Led planning and data visualization for a MAPPO-based cooperative driving policy for connected autonomous vehicles in SUMO, compared against a CACC baseline.</div>
-      </div>
-      <a class="pub-thumb" href="assets/projects/agent-cie.png" data-lightbox>
-        <img src="assets/projects/agent-cie.png"
-             alt="SUMO 기반 차량 단위 Multi-Agent Reinforcement Learning을 활용한 도시 교통 혼잡도 최적화 및 시각화 시스템 개발 프로젝트 포스터" loading="lazy">
-      </a>
-    </div>
+    <p class="view-all">
+      <a href="projects.html">View all projects &rarr;</a>
+    </p>
 
   </section>
 
   <!-- ==========================================================
-       5) Selected Publications — 대표 논문 3~5개만 표시
-       EDIT: 논문 블록(<article class="publication"> ... </article>)을
-       복사해서 추가하거나 내용을 수정하세요.
-       사용하지 않는 링크는 <a> 한 줄을 지우면 됩니다.
-       전체 논문 목록은 publications.html에서 관리합니다.
+       5) Selected Publications
+       publications.html의 위에서부터 data-limit 개를 자동으로 가져옵니다.
+       논문 추가/수정은 publications.html에서만 하세요.
+       (Projects도 같은 방식: projects.html)
        ========================================================== -->
   <section class="section">
     <h2>Selected Publications</h2>
 
-    <div class="pub-list pub-compact">
-
-      <article class="publication">
-        <a class="pub-thumb" href="assets/pubs/ksc2026-sumo-calibration.png" data-lightbox>
-          <img src="assets/pubs/ksc2026-sumo-calibration.png"
-               alt="ResNet 기반 차로 추론을 활용한 SUMO 도로망 반자동 보정 도구 논문의 검토 화면" loading="lazy">
-        </a>
-        <div class="pub-body">
-          <h3 class="pub-title">ResNet 기반 차로 추론을 활용한 SUMO 도로망 반자동 보정 도구<br>
-            <span lang="en">(Semi-automated SUMO Road Network Calibration Tool Using ResNet-based Lane Inference)</span></h3>
-          <p class="pub-authors"><strong>Chanjin Kim</strong>, DongHwa Shin</p>
-          <p class="pub-venue">KSC 2026 (한국정보과학회 한국소프트웨어종합학술대회) <span class="pub-type">&middot; Conference Paper &middot; First Author</span></p>
-          <p class="pub-links">
-            <a href="data/ResNet 기반 차로 추론을 활용한 SUMO 도로망 반자동 보정 도구.pdf" target="_blank" rel="noopener">PDF</a>
-          </p>
-        </div>
-      </article>
-
-      <article class="publication">
-        <a class="pub-thumb" href="assets/pubs/kcc2026-drt-dashboard.png" data-lightbox>
-          <img src="assets/pubs/kcc2026-drt-dashboard.png"
-               alt="DRT 차량 운영 패턴 분석을 위한 시각화 대시보드 설계 및 구현 논문 첫 페이지" loading="lazy">
-        </a>
-        <div class="pub-body">
-          <h3 class="pub-title">DRT 차량 운영 패턴 분석을 위한 시각화 대시보드 설계 및 구현<br>
-            <span lang="en">(Design and Implementation of a Visualization Dashboard for DRT Vehicle Operation Pattern Analysis)</span></h3>
-          <p class="pub-authors"><strong>Chanjin Kim</strong>, DongHwa Shin</p>
-          <p class="pub-venue">KCC 2026 (한국정보과학회 한국컴퓨터종합학술대회) <span class="pub-type">&middot; Conference Paper &middot; First Author</span></p>
-          <p class="pub-links">
-            <a href="data/DRT 차량 운영 패턴 분석을 위한 시각화 대시보드 설계 및 구현.pdf" target="_blank" rel="noopener">PDF</a>
-          </p>
-        </div>
-      </article>
-
-      <article class="publication">
-        <a class="pub-thumb" href="assets/pubs/kcc2025-safe-path.png" data-lightbox>
-          <img src="assets/pubs/kcc2025-safe-path.png"
-               alt="안전 인프라 데이터를 활용한 안전 경로 추천 및 시각화 시스템 논문 첫 페이지" loading="lazy">
-        </a>
-        <div class="pub-body">
-          <h3 class="pub-title">안전 인프라 데이터를 활용한 안전 경로 추천 및 시각화 시스템<br>
-            <span lang="en">(Safety Path Recommendation and Visualization System Using Safety Infrastructure Data)</span></h3>
-          <p class="pub-authors"><strong>Chanjin Kim</strong>, DongHwa Shin</p>
-          <p class="pub-venue">KCC 2025 (한국정보과학회 한국컴퓨터종합학술대회) <span class="pub-type">&middot; Conference Paper &middot; First Author</span></p>
-          <p class="pub-links">
-            <a href="data/안전 인프라 데이터를 활용한 안전 경로 추천 및 시각화 시스템.pdf" target="_blank" rel="noopener">PDF</a>
-          </p>
-        </div>
-      </article>
-
-    </div>
+    <div class="pub-list pub-compact" data-source="publications.html"
+         data-item=".publication" data-limit="3"></div>
 
     <p class="view-all">
       <a href="publications.html">View all publications &rarr;</a>
@@ -306,6 +221,7 @@
 </footer>
 
 <script src="js/lightbox.js"></script>
+<script src="js/home-lists.js"></script>
 
 </body>
 </html>
