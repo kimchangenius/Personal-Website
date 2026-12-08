@@ -355,6 +355,13 @@ main.container {
   }
 }
 
+/* 프로젝트 구분 (기간 아래: 과정, 역할) */
+.cv-meta {
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
 /* 프로젝트 포스터 썸네일 (오른쪽 열) */
 .cv-item-thumb {
   grid-template-columns: 150px 1fr 110px;
